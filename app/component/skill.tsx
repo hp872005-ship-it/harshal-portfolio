@@ -58,8 +58,9 @@ export default function Skill() {
                         </div>
                         <h3 className="mt-4 text-xl font-semibold">Next.js</h3>
                     </div>
-                    <h3 className="mt-4 text-xl font-semibold">Next.js</h3>
-                </div>
+                    </div>
+                
+                
 
                 <div className="bg-[#07142b] p-8 rounded-xl text-center border border-blue-900 hover:border-blue-500 hover:-translate-y-2 transition-all duration-300">
                     <FaNodeJs className="text-6xl text-green-500 mx-auto" />
